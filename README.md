@@ -1,4 +1,4 @@
-# Vrinda-Store-Analysis
+# Clothing-Store-Analysis
 Insights:
 
 Achieved top sales of INR 1.93 million in March.
