@@ -1,4 +1,4 @@
-# Vrinda-Store-Analysis
+# Clothing-Store-Analysis
 Insights:
 
 Achieved top sales of INR 1.93 million in March.
@@ -9,7 +9,7 @@ Conclusions:
 
 Peak sales months identified as February-April, August-September, and November-December.
 Women consistently constitute the primary consumer base year-round.
-Strategic focus for 2023 includes promoting female-centric categories (e.g., blouses, Kurtas, sarees) in top-performing states and expanding offerings during festive seasons.
+Strategic focus for 2026 includes promoting female-centric categories (e.g., blouses, Kurtas, sarees) in top-performing states and expanding offerings during festive seasons.
 Tools and Functions Utilized in MS Excel:
 
 Functions: IF, SUM, AVERAGE, TEXT
